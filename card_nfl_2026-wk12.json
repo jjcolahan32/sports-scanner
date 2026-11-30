@@ -184,8 +184,11 @@
       "cap": "single_ok",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "win",
+        "score": "NO 9\u201319 CIN"
+      }
     },
     {
       "game_id": "2026_12_LV_CLE",
@@ -220,8 +223,11 @@
       "cap": "single_ok",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "win",
+        "score": "LV 16\u201313 CLE"
+      }
     },
     {
       "game_id": "2026_12_LV_CLE",
@@ -256,8 +262,11 @@
       "cap": "single_ok",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "loss",
+        "score": "BAL 23\u201326 HOU"
+      }
     },
     {
       "game_id": "2026_12_NYG_IND",
@@ -292,8 +301,11 @@
       "cap": "dog",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "loss",
+        "score": "NYG 34\u201330 IND"
+      }
     },
     {
       "game_id": "2026_12_NYJ_MIA",
@@ -328,8 +340,11 @@
       "cap": "single_ok",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "win",
+        "score": "NYJ 23\u201312 MIA"
+      }
     },
     {
       "game_id": "2026_12_NYJ_MIA",
@@ -382,8 +397,11 @@
       "cap": "dog",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "loss",
+        "score": "ATL 14\u201328 MIN"
+      }
     },
     {
       "game_id": "2026_12_TEN_JAX",
@@ -454,8 +472,11 @@
       "cap": "single_ok",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "win",
+        "score": "NE 35\u201310 LAC"
+      }
     },
     {
       "game_id": "2026_12_NE_LAC",
@@ -490,8 +511,11 @@
       "cap": "single_ok",
       "verdict": "CONFIRMED",
       "rlm_tag": "NEUTRAL",
-      "graded": false,
-      "result": null
+      "graded": true,
+      "result": {
+        "outcome": "win",
+        "score": "NE 35\u201310 LAC"
+      }
     },
     {
       "game_id": "2026_12_CAR_TB",
